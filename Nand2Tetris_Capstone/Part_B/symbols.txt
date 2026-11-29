@@ -1,3 +1,0 @@
-# Labels (ROM addresses)
-
-# Variables (RAM addresses)
